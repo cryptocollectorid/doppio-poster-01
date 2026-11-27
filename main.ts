@@ -109,7 +109,8 @@ ${chip(120, 1124, 300, "Summary right after")}
 ${chip(436, 1124, 260, "Speaker labels")}
 ${chip(712, 1124, 248, "Ask Doppio")}
 
-<text x="540" y="1240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="${INK}">Try free - <tspan fill="${CORAL}">heydoppio.com</tspan></text>
+<text x="277" y="1240" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="${INK}">Try free - </text>
+<text x="485" y="1240" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="${CORAL}">heydoppio.com</text>
 <text x="540" y="1286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="${MUTED}">2 hours a month free. No card. No bot in your meeting.</text>
 </svg>
 `;
