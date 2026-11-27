@@ -82,7 +82,7 @@ function buildPoster(): string {
 <rect x="290" y="64" width="500" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.10" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.5"/>
 <text x="540" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="${INK}">AI NOTE TAKER</text>
 
-<text x="540" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="172" font-weight="700" fill="${INK}">Doppio<tspan fill="${CORAL}">.</tspan></text>
+<svg x="210" y="150" width="660" height="200" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#F3EEE9"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#F3EEE9">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
 <text x="540" y="372" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="${PEACH}">Every word. Captured.</text>
 <text x="540" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="${MUTED}">Transcribes &amp; summarises in 60+ languages —</text>
 <text x="540" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="${MUTED}">even when speakers switch mid-sentence.</text>
@@ -96,8 +96,10 @@ function buildPoster(): string {
 ${lines}
 <line x1="130" y1="824" x2="950" y2="824" stroke="${INK}" stroke-opacity="0.20" stroke-width="1.5"/>
 <text x="130" y="862" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="${PEACH}">SUMMARY &amp; ACTION ITEMS</text>
-<text x="130" y="892" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="${INK}">✓  Ben owns the checklist and the demo</text>
-<text x="130" y="922" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="${INK}">✓  Pricing page goes live next week</text>
+<path d="M132 886 l6 7 l11 -13" stroke="${PEACH}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="892" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="${INK}">Ben owns the checklist and the demo</text>
+<path d="M132 916 l6 7 l11 -13" stroke="${PEACH}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="922" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="${INK}">Pricing page goes live next week</text>
 
 ${waveBars(120, 1010, [13, 26, 18, 35, 23, 40, 29, 44, 24, 36, 17, 30, 20, 37, 16, 28, 19, 34, 14, 25])}
 ${chip(120, 1052, 236, "60+ languages")}
@@ -107,7 +109,7 @@ ${chip(120, 1124, 300, "Summary right after")}
 ${chip(436, 1124, 260, "Speaker labels")}
 ${chip(712, 1124, 248, "Ask Doppio")}
 
-<text x="540" y="1240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="${INK}">Try free — <tspan fill="${CORAL}">heydoppio.com</tspan></text>
+<text x="540" y="1240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="${INK}">Try free - <tspan fill="${CORAL}">heydoppio.com</tspan></text>
 <text x="540" y="1286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="${MUTED}">2 hours a month free. No card. No bot in your meeting.</text>
 </svg>
 `;
